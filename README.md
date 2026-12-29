@@ -73,7 +73,7 @@ func _on_twitch_event_custom_point_reward_redeem(reward: GReward):
 
 You can find the full code here: [chat message example](https://github.com/Owlkaline/TwitchEventSub-rs/blob/main/examples/chat_messages.rs)
 
-Here is a sample match statement of how you recieve events
+Here is a sample match statement of how you receive events
 ```rust
 // users program main loop simulation
 let bot_response = "Thank you for chatting!";
